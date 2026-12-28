@@ -12,4 +12,4 @@ congrats!\
 thats it!\
 \
 \
--# by sailor24
+<sup> by sailor24</sup>
