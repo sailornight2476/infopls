@@ -2,7 +2,7 @@
 ## ultra small &amp; lightweight system info tool for linux
 \
 infopls great for: EXTREMELY limited setups, like 90s computers or floppy installs, and also great for average users!
-\
+
 ## HOW TO INSTALL
 -download infopls.sh\
 -run infopls.sh\
