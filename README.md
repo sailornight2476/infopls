@@ -9,7 +9,7 @@ infopls great for: EXTREMELY limited setups, like 90s computers or floppy instal
 -type infopls in your terminal\
 \
 congrats!\
-thats it!\
+thats it!
 \
 ### THIS PROJECT HAS NO USE OF GENERATIVE AI
 \
