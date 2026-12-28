@@ -12,6 +12,8 @@ congrats!\
 thats it!\
 \
 \
+### THIS PROJECT HAS NO USE OF GENERATIVE AI
+\
 <sup> by sailor24</sup>
 \
 \
