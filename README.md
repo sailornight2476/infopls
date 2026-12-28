@@ -10,7 +10,7 @@ infopls great for: EXTREMELY limited setups, like 90s computers or floppy instal
 \
 congrats!\
 thats it!
-\
+
 ### THIS PROJECT HAS NO USE OF GENERATIVE AI
 \
 <sup> by sailor24</sup>
