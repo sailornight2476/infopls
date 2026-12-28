@@ -13,3 +13,9 @@ thats it!\
 \
 \
 <sup> by sailor24</sup>
+\
+\
+\
+\
+\
+ps: to uninstall type infopls --uninstall
